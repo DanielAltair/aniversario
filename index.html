@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Dos años contigo ❤️</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+<audio id="musica" loop>
+    <source src="musica.mp3" type="audio/mpeg">
+    
+</audio>
+
+<div class="container">
+
+    <h1>🎉 2 años juntos 🎉</h1>
+    <h5>(en realidad 20 jiji)</h5>
+    <p class="intro">
+        Dos años contigo y todavía me sigues gustando más cada día 😏
+    </p>
+
+    <!-- BOTÓN DIVERTIDO -->
+    <button class="btn" onclick="mensajeDivertido()">NO TOQUES ESTO</button>
+    <p id="mensaje" class="mensaje"></p>
+
+    <!-- MÚSICA -->
+    <button class="btn musica" onclick="toggleMusica()">🎵 Nuestra canción</button>
+
+    <!-- CARTA -->
+    <section class="seccion">
+        <h2>Una carta para ti 💌</h2>
+        <p id="carta"></p>
+        <button class="btn pequeña" onclick="mostrarCarta()">Leer carta</button>
+    </section>
+
+    <!-- GALERÍA -->
+    <section class="seccion">
+        <h2>Nuestros momentazos 📸</h2>
+        <div class="galeria">
+            <img src="img/foto1.jpeg">
+            <img src="img/foto2.jpeg">
+            <img src="img/foto3.jpeg">
+        </div>
+    </section>
+
+ <section class="seccion">
+    <h2>Próxima aventura 🏰</h2>
+
+    <p class="aventura">
+        El Castillo de las Guardas <br>
+        <strong>(fecha a elegir)</strong>
+    </p>
+
+    <img src="img/castillo.png" alt="El Castillo de las Guardas" class="foto-aventura">
+</section>
+
+    <!-- MINI JUEGO -->
+    <section class="seccion">
+        <h2>Mini test 😎</h2>
+        <p>¿Quién quiere más al otro?</p>
+        <button class="btn pequeña" onclick="respuesta()">Yo</button>
+        <button class="btn pequeña" onclick="respuesta()">Tú</button>
+        <p id="resultado"></p>
+    </section>
+
+    <footer>
+        <p>Hecho con amor, risas y muchas ganas de seguir contigo ❤️</p>
+    </footer>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,124 @@
+@charset "UTF-8";
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #ff758c, #ff7eb3);
+}
+
+.container {
+    max-width: 900px;
+    margin: 40px auto;
+    background: white;
+    padding: 40px;
+    border-radius: 25px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.25);
+    animation: aparecer 1s ease;
+}
+
+h1 {
+    text-align: center;
+    color: #e91e63;
+}
+
+h5 {
+	text-align: center;
+    color: #e91e63;
+}
+
+.intro {
+    text-align: center;
+    font-size: 18px;
+}
+
+.btn {
+    display: block;
+    margin: 15px auto;
+    padding: 15px 30px;
+    border-radius: 30px;
+    border: none;
+    background: #673ab7;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: scale(1.08);
+    background: #512da8;
+}
+
+.musica {
+    background: #009688;
+}
+
+.pequeña {
+    font-size: 14px;
+    padding: 10px 20px;
+}
+
+.mensaje {
+    text-align: center;
+    font-size: 20px;
+    min-height: 30px;
+}
+
+.seccion {
+    margin-top: 50px;
+}
+
+.galeria {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.galeria img {
+    width: 180px;        /* tamaño normal */
+    height: 180px;       /* fuerza proporción */
+    object-fit: cover;  /* recorta sin deformar */
+    border-radius: 15px;
+    transition: transform 0.3s, box-shadow 0.3s;
+    cursor: pointer;
+}
+
+.galeria img:hover {
+    transform: scale(1.08);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+}
+
+footer {
+    text-align: center;
+    margin-top: 40px;
+    color: #777;
+}
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+.aventura {
+    text-align: center;
+    font-size: 22px;
+    margin-top: 15px;
+    color: #444;
+}
+.foto-aventura {
+    display: block;
+    max-width: 500px;
+    width: 100%;
+    margin: 25px auto 0 auto;
+    border-radius: 20px;
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.25);
+    transition: transform 0.3s;
+}
+.foto-aventura:hover {
+    transform: scale(1.03);
+}
